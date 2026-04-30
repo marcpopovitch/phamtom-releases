@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Phamtom Updates</title>
+    <link>https://github.com/marcpopovitch/phamtom-releases</link>
+    <description>Mises à jour de Phamtom</description>
+    <language>fr</language>
+    <item>
+      <title>Phamtom 0.1.1</title>
+      <pubDate>Thu, 30 Apr 2026 18:06:34 +0000</pubDate>
+      <sparkle:version>0.1.1</sparkle:version>
+      <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[]]></description>
+      <enclosure url="https://github.com/marcpopovitch/phamtom-releases/releases/download/v0.1.1/Phamtom.dmg" type="application/octet-stream" sparkle:edSignature="Vg0sMayiSvGFqSRoodOJEzPDIRqistYaY5NlvyrcjOmIk0HHVAZpp0l8OccoDCcGlRCOp56BPoHbvsZMPfyqAA==" length="6388281" />
+    </item>
+  </channel>
+</rss>
