@@ -6,6 +6,15 @@
     <description>Mises à jour de Phamtom</description>
     <language>fr</language>
     <item>
+      <title>SCAM Whispr 0.3.1</title>
+      <pubDate>Fri, 27 Nov 2026 12:58:32 +0000</pubDate>
+      <sparkle:version>0.3.1</sparkle:version>
+      <sparkle:shortVersionString>0.3.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Les nouveaux codes connectent les invités aux modèles et à la langue du serveur. La recherche des mises à jour démarre dès l’ouverture de l’application.]]></description>
+      <enclosure url="https://github.com/marcpopovitch/phamtom-releases/releases/download/v0.3.1/SCAM-Whispr.dmg" type="application/octet-stream" sparkle:edSignature="dLgIsrSQUBjjykoqxdh3OGYEVeYMpIRPXloOThxhHBwXIIvmCCjLiZZblmqhd1JEb6jAuz4iJnEizDD+MqL+Bw==" length="17616215" />
+    </item>
+    <item>
       <title>Phamtom 0.1.1</title>
       <pubDate>Thu, 30 Apr 2026 18:06:34 +0000</pubDate>
       <sparkle:version>0.1.1</sparkle:version>
