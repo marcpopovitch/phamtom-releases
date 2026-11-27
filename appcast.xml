@@ -6,6 +6,16 @@
     <description>Mises à jour de Phamtom</description>
     <language>fr</language>
     <item>
+      <title>SCAM Whispr 0.3.2</title>
+      <pubDate>Fri, 27 Nov 2026 13:13:03 +0000</pubDate>
+      <sparkle:version>0.3.2</sparkle:version>
+      <sparkle:shortVersionString>0.3.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Avec un code rattaché au serveur de votre administrateur, l’audio de vos dictées est envoyé à OpenAI pour transcription. Les dictées longues sont envoyées par morceaux pendant que vous parlez. Si le service est indisponible ou trop lent, la transcription reprend sur votre Mac. Votre code actuel reste valable.
+]]></description>
+      <enclosure url="https://github.com/marcpopovitch/phamtom-releases/releases/download/v0.3.2/SCAM-Whispr.dmg" type="application/octet-stream" sparkle:edSignature="zTNHOMEZfJUFCWhao8NrmWvmweaSXv29gMpBtCuDvWv58y0vV86xWMwuKxHmN0AuJ+v8Brp3oq8ywrRsOdy5AA==" length="17614328" />
+    </item>
+    <item>
       <title>SCAM Whispr 0.3.1</title>
       <pubDate>Fri, 27 Nov 2026 12:58:32 +0000</pubDate>
       <sparkle:version>0.3.1</sparkle:version>
