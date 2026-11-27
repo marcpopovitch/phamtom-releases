@@ -6,6 +6,16 @@
     <description>Mises à jour de Phamtom</description>
     <language>fr</language>
     <item>
+      <title>SCAM Whispr 0.3.3</title>
+      <pubDate>Fri, 27 Nov 2026 13:26:28 +0000</pubDate>
+      <sparkle:version>0.3.3</sparkle:version>
+      <sparkle:shortVersionString>0.3.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Dans Super admin, partagez un mot ou une expression avec vos invités. Les termes sont activés par défaut. Chaque invité peut désactiver ou réactiver un terme dans Vocabulaire. Le choix est conservé sur son compte. La transcription OpenAI via le serveur en tient compte dès la prochaine requête. Le libellé Reformulation des comptes rattachés affiche désormais le modèle du serveur.
+]]></description>
+      <enclosure url="https://github.com/marcpopovitch/phamtom-releases/releases/download/v0.3.3/SCAM-Whispr.dmg" type="application/octet-stream" sparkle:edSignature="W6Gg+fuYKBLIMWDtTKxWh6JVm/mJ56QpoMoE/JiCFF+VQ98pR7vuNcmfrVp2EqmZBQCREL7Kc3xGrMVNWW3aBw==" length="17651459" />
+    </item>
+    <item>
       <title>SCAM Whispr 0.3.2</title>
       <pubDate>Fri, 27 Nov 2026 13:13:03 +0000</pubDate>
       <sparkle:version>0.3.2</sparkle:version>
