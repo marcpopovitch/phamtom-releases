@@ -6,6 +6,18 @@
     <description>Mises à jour de Phamtom</description>
     <language>fr</language>
     <item>
+      <title>SCAM Whispr 0.3.5</title>
+      <pubDate>Fri, 27 Nov 2026 18:53:46 +0000</pubDate>
+      <sparkle:version>0.3.5</sparkle:version>
+      <sparkle:shortVersionString>0.3.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Les comptes rattachés reçoivent désormais le réglage « Mode ultra-rapide » de leur administrateur. Lorsqu’il est activé, la dictée ordinaire colle le texte dès la fin de la transcription. La commande et la traduction gardent leur traitement habituel.
+
+Pendant une longue dictée en ligne, une pause commencée juste avant dix secondes peut maintenant déclencher l’envoi du premier morceau.
+]]></description>
+      <enclosure url="https://github.com/marcpopovitch/phamtom-releases/releases/download/v0.3.5/SCAM-Whispr.dmg" type="application/octet-stream" sparkle:edSignature="1CMBFNcSGqnex6II9cFb2KPB/HqUwAhkFSMKzzmxQn0IexipH9QtwOWWigwRgVoXkwRPC13w/Bcos3tzKXV4Cg==" length="17689921" />
+    </item>
+    <item>
       <title>SCAM Whispr 0.3.4</title>
       <pubDate>Fri, 27 Nov 2026 13:31:50 +0000</pubDate>
       <sparkle:version>0.3.4</sparkle:version>
