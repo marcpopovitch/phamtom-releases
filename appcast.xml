@@ -6,6 +6,16 @@
     <description>Mises à jour de Phamtom</description>
     <language>fr</language>
     <item>
+      <title>SCAM Whispr 0.3.6</title>
+      <pubDate>Mon, 30 Nov 2026 10:59:28 +0000</pubDate>
+      <sparkle:version>0.3.6</sparkle:version>
+      <sparkle:shortVersionString>0.3.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[Améliorations internes et préparation d’une fonction réservée à l’administrateur. Rien ne change dans votre utilisation de SCAM Whispr.
+]]></description>
+      <enclosure url="https://github.com/marcpopovitch/phamtom-releases/releases/download/v0.3.6/SCAM-Whispr.dmg" type="application/octet-stream" sparkle:edSignature="eVEd2ZxTIldOA2AwN3nK2LcOdQzOkkwR3Zaa09VMFQZ/Cz0abfNm1jX+fg5McguA4tSUahi5uczqI1TdXtG9CQ==" length="17778299" />
+    </item>
+    <item>
       <title>SCAM Whispr 0.3.5</title>
       <pubDate>Fri, 27 Nov 2026 18:53:46 +0000</pubDate>
       <sparkle:version>0.3.5</sparkle:version>
